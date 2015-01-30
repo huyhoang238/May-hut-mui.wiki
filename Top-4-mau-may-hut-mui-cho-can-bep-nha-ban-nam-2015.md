@@ -1,8 +1,8 @@
 
-Ngay nay **** ngay cang tro nen pho bien trong cac gian bep Viet. Trong do cac loai may hut mui nhap khau tu chau Au duoc ua chuong hon ca boi gia thanh va chat luong deu rat tot.
+Ngay nay **[may hut mui](http://thegioibepnhapkhau.vn/may-hut-mui.html)** ngay cang tro nen pho bien trong cac gian bep Viet. Trong do cac loai may hut mui nhap khau tu chau Au duoc ua chuong hon ca boi gia thanh va chat luong deu rat tot.
 
 Khi ban nau an trong bep dac biet la cac mon nuong, chien ran, dieu lam cac ba noi tro cam thay kho chiu nhat la khoi toa ra khap gian bep, dong thoi lan sang cac can phong khac lam cho ca nha am mui khoi, khoi con am vao quan ao, do dac gay mui hoi. Ben canh do viec nay con anh huong den suc khoe cua nhieu nguoi trong gia dinh ban nhu nguoi gia tre nho….
-Chinh vi vay, trong moi gian bep ngay nay deu khong the thieu nhung chiec may hut mui. Tuy nhien, ban dang ban khoan khong biet mua may hut mui nao tot nhat hay khong biet mua may hut mui o dau gia re va chat luong nhat? Hay tham khao nhung mau may hut mui nhap khau tu EU duoi day tai sieu thi The Gioi Bep Nhap Khau de sam cho gia dinh cua minh nhung san pham may hut mui tot nhat nhe!
+Chinh vi vay, trong moi gian bep ngay nay deu khong the thieu nhung chiec may hut mui. Tuy nhien, ban dang ban khoan khong biet mua may hut mui nao tot nhat hay khong biet mua may hut mui o dau gia re va chat luong nhat? Hay tham khao nhung mau [may hut mui nhap khau](http://thegioibepnhapkhau.vn/may-hut-mui.html) tu EU duoi day tai sieu thi The Gioi Bep Nhap Khau de sam cho gia dinh cua minh nhung san pham may hut mui tot nhat nhe!
 
 1. May hut mui Fagor
 Nhung san pham may hut mui Fagor tu Tay Ban Nha luon duoc ua chuong hang dau boi gia thanh tuong doi phu hop va ben. May hut mui Fagor co 3 muc toc do hut, dieu khien bang nut truot "Slider" voi cong nghe Silence plus (do on cuc thap), den canh bao ve sinh phin loc mo, chieu sang bang den Halogen va he thong cam bien hut tu dong. San pham duoc bao hanh toi 2 nam.
