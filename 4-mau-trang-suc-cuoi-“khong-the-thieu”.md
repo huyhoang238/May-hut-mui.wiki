@@ -17,11 +17,11 @@ Hoa tai la mot trong bon mon trang suc “khong the thieu” cua nhieu ban. Moi 
 Neu ban so huu mot khuon mat tron thi tot nhat ban nen chon mot doi hoa tai thuon dai voi cac duong cong goc canh se giup khuon mat thon dai va co goc canh hon **[trang suc vang](http://www.trangsuc.doji.vn/vi-VN/Loc-Phat-Tai/Trang-suc-vang-ta-Loc-Phat-Tai/doji.html)**. 
 Co nhieu kieu khuyen tai nhu: hinh bau duc, hinh chu nhat, hoa tai hinh vuong, hoa tai hinh tam giac. Voi tung khuon mat, ban nen can nhac khi deo cac kieu khuyen tai sao cho phu hop:
 ![](http://www.trangsuc.doji.vn/Upload/01.Sanpham/2015/thang-5/Vangtagandaquy/1d.jpg)
--	Mat trai xoan: Phu hop voi moi kieu hoa tai tu nhung phong cach khac la den nhung kieu mem mai. Tuy nhien ban nen tranh lua chon mot doi hoa tai qua dai va nho vi voi mot doi hoa tai nhu vay se khien khuon mat dai hon.
--	Mat hinh trai tim: Phu hop voi kieu hoa tai to ban duoi nhu hinh giot nuoc, hinh den chum hoac tam giac…. Kieu hoa tai nay se giup ban tro nen xinh dep hon. 
--	Mat vuong: Phu hop voi kieu hoa tai tron, co goc canh giup khuon mat tro nen mem mai hon.
--	Mat dai va gay: Phu hop voi kieu hoa tai don gian, co 3 goc canh tao cho khuon mat day dan hon: hoa tai hinh tron, hoa tai hinh tam giac, hoa tai hinh vuong.
--	Mat kim cuong: Phu hop voi kieu hoa tai ngan va ban to hay kieu hoa tai nho nhan….
--	Mat tam giac: Phu hop voi hoa tai co kieu dang uon cong hoac hinh o van to, hinh tron…
+* Mat trai xoan: Phu hop voi moi kieu hoa tai tu nhung phong cach khac la den nhung kieu mem mai. Tuy nhien ban nen tranh lua chon mot doi hoa tai qua dai va nho vi voi mot doi hoa tai nhu vay se khien khuon mat dai hon.
+* Mat hinh trai tim: Phu hop voi kieu hoa tai to ban duoi nhu hinh giot nuoc, hinh den chum hoac tam giac…. Kieu hoa tai nay se giup ban tro nen xinh dep hon. 
+* Mat vuong: Phu hop voi kieu hoa tai tron, co goc canh giup khuon mat tro nen mem mai hon.
+* Mat dai va gay: Phu hop voi kieu hoa tai don gian, co 3 goc canh tao cho khuon mat day dan hon: hoa tai hinh tron, hoa tai hinh tam giac, hoa tai hinh vuong.
+* Mat kim cuong: Phu hop voi kieu hoa tai ngan va ban to hay kieu hoa tai nho nhan….
+* Mat tam giac: Phu hop voi hoa tai co kieu dang uon cong hoac hinh o van to, hinh tron…
 
 Hy vong, qua nhung chia se ma Doji mang lai, cac ban co the yen tam khi chon cho minh nhung bo trang suc phu hop nhat ngay tu bay gio nhe. 
